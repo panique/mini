@@ -54,7 +54,8 @@ define('URL', URL_PROTOCOL . URL_DOMAIN . URL_SUB_FOLDER);
  */
 define('DB_TYPE', 'mysql');
 define('DB_HOST', '127.0.0.1');
-define('DB_NAME', 'mini');
-define('DB_USER', 'root');
-define('DB_PASS', 'your_password');
+define('DB_NAME', 'u230474653_mini');
+define('DB_USER', 'u230474653_Parker92');
+define('DB_PASS', 'Parker92700%');
 define('DB_CHARSET', 'utf8');
+/*date_default_timezone_set('Europe/Paris');*/

@@ -17,16 +17,19 @@ class Application
      */
     public function __construct()
     {
+        // Start the session if it is not already started
+        if (session_status() == PHP_SESSION_NONE) {
+            session_start();
+        }
         // create array with URL parts in $url
         $this->splitUrl();
 
         // check for controller: no controller given ? then load start-page
         if (!$this->url_controller) {
 
-            require APP . 'controller/home.php';
-            $page = new Home();
+            require APP . 'controller/tracabilitySheets.php';
+            $page = new TracabilitySheets();
             $page->index();
-
         } elseif (file_exists(APP . 'controller/' . $this->url_controller . '.php')) {
             // here we did check for controller: does such a controller exist ?
 
@@ -36,7 +39,7 @@ class Application
             $this->url_controller = new $this->url_controller();
 
             // check for method: does such a method exist in the controller ?
-            if (method_exists($this->url_controller, $this->url_action)) {
+            if (method_exists($this->url_controller, ($this->url_action ?? ''))) {
 
                 if (!empty($this->url_params)) {
                     // Call the method and pass arguments to it
@@ -45,13 +48,11 @@ class Application
                     // If no parameters are given, just call the method without parameters, like $this->home->method();
                     $this->url_controller->{$this->url_action}();
                 }
-
             } else {
-                if (strlen($this->url_action) == 0) {
+                if (strlen($this->url_action ?? '') == 0) {
                     // no action defined: call the default index() method of a selected controller
                     $this->url_controller->index();
-                }
-                else {
+                } else {
                     header('location: ' . URL . 'problem');
                 }
             }

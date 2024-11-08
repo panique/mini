@@ -1,90 +1,39 @@
-body {
-    font-family: Arial;
-    font-size: 14px;
+.navbar {
+  background-color: #000000 !important; /* Black background */
+  border-bottom: 4px solid #ffa500 !important; /* Orange border at the bottom */
 }
-.logo {
-    font-size: 100px;
-    font-weight: bolder;
-    letter-spacing: -6px;
-    color: #222;
-    margin: 20px 30px;
+.navbar-nav .nav-link {
+  color: #ffffff !important; /* White text for navbar links */
 }
-.logo .number {
-    color: #222;
-    opacity: 0.1;
+.navbar-nav .nav-link:hover {
+  color: #ffa500 !important; /* Orange hover effect on links */
 }
-.navigation {
-    margin-left: 33px;
+
+.navbar-toggler {
+  border-color: #ffffff !important;
 }
-.navigation a {
-    display: inline-block;
-    padding: 10px 15px;
-    text-decoration: none;
-    font-size: 14px;
-    text-transform: uppercase;
-    font-weight: bold;
-    border: 2px solid #222;
-    background: #222;
-    color: #fff;
+
+/* Classe pour couleur de tolérance dans la plage acceptable */
+.bg-tolerance-ok {
+  background-color: #16c03e !important; /* Vert */
+  color: white;
 }
-.navigation a:hover {
-    color: #222;
-    background: transparent;
+
+/* Classe pour couleur de tolérance en dehors de la plage acceptable */
+.bg-tolerance-wrong {
+  background-color: #dc3545 !important; /* Rouge */
+  color: white;
 }
-.container {
-    border: 1px solid #ddd;
-    padding: 20px;
-    margin: 33px;
+
+/* Classe pour couleur de tolérance quand aucune valeur n'est entrée */
+.bg-tolerance-default {
+  background-color: #f8f9fa !important; /* Gris */
+  color: #212529 !important;
 }
-.container a {
-    color: #222;
+
+.card-footer {
+  background-color: #ffa500 !important; 
 }
-.container table {
-    font-size: 11px;
-    margin-top: 20px;
-}
-.container table thead td {
-    background-color: #f5f5f5;
-    padding: 4px 10px;
-}
-.container table tbody td {
-    padding: 4px 10px;
-}
-.container .box {
-    border-top: 1px solid #ddd;
-    padding-top: 10px;
-    margin-top: 30px;
-}
-.container input {
-    background-color: #f5f5f5;
-    border: 0;
-    padding: 5px 10px;
-}
-.container input[type="submit"] {
-    background-color: #ccc;
-    cursor: pointer;
-}
-.container input[type="submit"]:hover {
-    background-color: #222;
-    color: #fff;
-}
-.container button {
-    background-color: #ccc;
-    border: 0;
-    padding: 5px 10px;
-    cursor: pointer;
-}
-.container button:hover {
-    background-color: #222;
-    color: #fff;
-}
-.footer {
-    padding: 20px;
-    margin: 33px;
-    text-align: right;
-    font-size: 11px;
-    opacity: 0.5;
-}
-.footer a {
-    color: #454545;
+.card-body {
+  background-color: #fffff6 !important; 
 }
