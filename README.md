@@ -11,6 +11,14 @@ MINI is easy to install, runs nearly everywhere and doesn't make things more com
 For a deeper introduction into MINI have a look into this blog post:
 [MINI, an extremely simple barebone PHP application](http://www.dev-metal.com/mini-extremely-simple-barebone-php-application/).
 
+## What I’m building now
+
+A short word from the creator of this project. I'm not really doing PHP anymore, but building other things now:
+- [Blackout](https://blackoutapp.io?utm_source=github) — turn off your MacBook’s built-in display automatically while using an external monitor, keeping the lid open.
+- [Notes Plus](https://notesplus.io?utm_source=github) — an Apple Notes alternative built on local Markdown files, with code highlighting, LaTeX, mhchem, Kanban view etc. (macOS, Windows, Linuxes)
+  
+Maybe you find this useful ;)
+
 ## Features
 
 - extremely simple, easy to understand
